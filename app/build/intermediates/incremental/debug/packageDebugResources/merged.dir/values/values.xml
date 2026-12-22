@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Vizitki" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#7C3FE4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#B99AEF</item>
+        <item name="colorTertiary">#F3DCE8</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#F6F3FB</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
